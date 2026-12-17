@@ -1,3 +1,7 @@
+//go:build !js
+
+// The tests drive the listener over real TCP sockets, which browsers lack.
+
 package core
 
 import (
